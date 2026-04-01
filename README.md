@@ -22,12 +22,12 @@ Track your daily expenses, categorize them, and manage your budget efficiently.
 
 ## 📸 Screenshots
 
-![App Screenshot](screenshots/app.png)
+![App Screenshot](https://github.com/Abhay-Mishra-2712/expense-tracker/blob/main/public/screenshots/app.png)
 
 ## ⚙️ Run Locally
 
 1. Clone the repo
-   git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+   git clone https://github.com/Abhay-Mishra-2712/expense-tracker
 
 2. Install dependencies
    npm install
@@ -50,6 +50,6 @@ Never commit your .env file — it is already in .gitignore.
 
 ## 👨‍💻 Author
 
-Your Name
+Abhay Mishra
 🔗 LinkedIn: (https://www.linkedin.com/in/abhaymishra2712/)
 💻 GitHub: (https://github.com/Abhay-Mishra-2712)
